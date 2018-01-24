@@ -27,3 +27,9 @@ The Options category contains the following options:
   * Simple - attempt to match a simple list of tvheadend genres to create a simply colored epg in kodi
   * Original - include only the original genre information (can pass genre as category for no color on epg in kodi)
 
+
+***
+### Jump to the other categories
+Xtra-Details Order
+Tvheadend
+Location
