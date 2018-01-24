@@ -29,16 +29,21 @@ The Xtra-Details Order category is where you can set the order of the items that
  
 ## Examples of the appended description using the default settings look like this:
 NEW "Harrisburg" | Season 22 - Episode 3 | First aired: January 22, 2018
+
 The 1963-1968 NASA archive of U.S. Air Force Col. Pearl Tucker; a painted "Bucher" box circa 1800; Randy Gumpert baseball archive.
+
 TV-G | STEREO | CC 
  
  
-A shipwrecked man (Michael York) and a feline woman (Barbara Carrera) flee a mad scientist (Burt Lancaster) who makes half-human beasts. 
+A shipwrecked man (Michael York) and a feline woman (Barbara Carrera) flee a mad scientist (Burt Lancaster) who makes half-human beasts.
+
 TV-PG | CC | Released: 1977 | Cast: Burt Lancaster, Michael York, Barbara Carrera, Nigel Davenport, Richard Basehart, Nick Cravat, Fumio Demura, Bob Ozman, Gary Baxley, John Gillespie, David Cass 
  
  
 NEW - PREMIERE "Scanning the Pyramids" | Season 17 - Episode 1 | First aired: January 24, 2018
-Scientists make a historic discovery in their search to solve the 4,500-year-old mystery of what lies within the Great Pyramid of Giza. 
+
+Scientists make a historic discovery in their search to solve the 4,500-year-old mystery of what lies within the Great Pyramid of Giza.
+
 TV-G | STEREO | CC 
   
 ***
