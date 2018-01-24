@@ -1,4 +1,4 @@
-## There are 4 categories in the zap2epg Configure Settings and Options.
+## zap2epg Configure Settings and Options - Options.
 
 ![Options](https://i.imgur.com/3XUjwFP.png)
 
