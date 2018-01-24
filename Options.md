@@ -1,4 +1,4 @@
-## zap2epg Configure Settings and Options - Options.
+## zap2epg Configure Settings and Options - Options
 
 ![Options](https://i.imgur.com/3XUjwFP.png)
 
@@ -20,14 +20,14 @@ The Options category contains the following options:
 * This will add the episode/series thumbnail to the xmltv.xml file for each program
 * You can choose from episode, series or none
 
-## Include Episode Genres (requires Download Extra Details enabled)
+## Include Episode Genres
 * This will add the genre information to the xmltv.xml file for each program
 * You can choose from:
   * Full - attempt to match as many tvheadend genres as possible in order to fully colorize the epg in kodi
   * Simple - attempt to match a simple list of tvheadend genres to create a simply colored epg in kodi
   * Original - include only the original genre information (can pass genre as category for no color on epg in kodi)
-
-
+* Requires Download Extra Details enabled
+ 
 ***
 ### Jump to the other categories
 [Xtra-Details Order](https://github.com/edit4ever/script.module.zap2epg/wiki/Xtra-Details-Order)
