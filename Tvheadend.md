@@ -4,7 +4,7 @@
  
 ***
 ### Jump to the other categories
-
+[Options](https://github.com/edit4ever/script.module.zap2epg/wiki/Options)
  
 [Xtra-Details Order](https://github.com/edit4ever/script.module.zap2epg/wiki/Xtra-Details-Order)
  
