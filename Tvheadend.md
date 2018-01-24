@@ -1,6 +1,8 @@
 ## zap2epg Configure Settings and Options - Tvheadend
 ![Tvheadend](https://i.imgur.com/LETdkbP.png)
  
+The Tvheadend category conatins the following options:
+
  
 ***
 ### Jump to the other categories
