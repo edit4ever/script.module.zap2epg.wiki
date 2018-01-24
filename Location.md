@@ -1,4 +1,4 @@
 ## zap2epg Configure Settings and Options - Location
-https://i.imgur.com/1Xn6EqW.png
+![Location](https://i.imgur.com/1Xn6EqW.png)
 
 ### This category is not intended to be edited - it is used by the addon for configuration
