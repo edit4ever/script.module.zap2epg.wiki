@@ -14,4 +14,4 @@ It contains the following options:
 
 [Jump to Setup](https://github.com/edit4ever/script.module.zap2epg/wiki/Setup)
  
-Jump to Option Descriptions
+[Jump to Options](https://github.com/edit4ever/script.module.zap2epg/wiki/Options)
