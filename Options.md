@@ -30,6 +30,6 @@ The Options category contains the following options:
 
 ***
 ### Jump to the other categories
-Xtra-Details Order
+[Xtra-Details Order](https://github.com/edit4ever/script.module.zap2epg/wiki/Xtra-Details-Order)
 Tvheadend
 Location
