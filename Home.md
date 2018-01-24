@@ -1,5 +1,4 @@
-![zap2epg icon](https://github.com/edit4ever/script.module.zap2epg/blob/master/resources/icon.png)
-# zap2epg - an xmltv grabber for USA and Canada
+# zap2epg - xmltv grabber for USA and Canada
 
 The zap2epg addon was designed to use the new zap2it website listings data to create an xmltv.xml file for use in your personal epg setup.  It was originally intended to be used with the tvheadend backend but is capable of being run without tvheadend.  Configuration is done through the addon in kodi and it installs a grabber to be used in the tvheadend system.  This way the xmltv.xml file can be easily updated through cron.
 
