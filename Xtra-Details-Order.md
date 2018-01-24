@@ -27,7 +27,7 @@ The Xtra-Details Order category is where you can set the order of the items that
 * Cast
 * Movie Release Year
  
-### Examples of the appended description using the default settings look like this:
+### Examples of the appended description using the default settings:
 
 ***
 
