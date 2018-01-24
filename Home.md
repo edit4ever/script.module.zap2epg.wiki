@@ -12,6 +12,5 @@ It contains the following options:
 * enable/disable tvheadend backend acccess
 * if using tvheadend, option to append the service name (allows tvheadend to auto-match the epg source to the channel)
 
-Jump to Setup
- 
+[Jump to Setup](https://github.com/edit4ever/script.module.zap2epg/wiki/Setup) 
 Jump to Option Descriptions
