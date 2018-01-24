@@ -27,7 +27,10 @@ The Xtra-Details Order category is where you can set the order of the items that
 * Cast
 * Movie Release Year
  
-## Examples of the appended description using the default settings look like this:
+### Examples of the appended description using the default settings look like this:
+
+***
+
 NEW "Harrisburg" | Season 22 - Episode 3 | First aired: January 22, 2018
 
 The 1963-1968 NASA archive of U.S. Air Force Col. Pearl Tucker; a painted "Bucher" box circa 1800; Randy Gumpert baseball archive.
