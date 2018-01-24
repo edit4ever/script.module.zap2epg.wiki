@@ -34,11 +34,17 @@ The 1963-1968 NASA archive of U.S. Air Force Col. Pearl Tucker; a painted "Buche
 
 TV-G | STEREO | CC 
  
+
+***
+
  
 A shipwrecked man (Michael York) and a feline woman (Barbara Carrera) flee a mad scientist (Burt Lancaster) who makes half-human beasts.
 
 TV-PG | CC | Released: 1977 | Cast: Burt Lancaster, Michael York, Barbara Carrera, Nigel Davenport, Richard Basehart, Nick Cravat, Fumio Demura, Bob Ozman, Gary Baxley, John Gillespie, David Cass 
  
+
+***
+
  
 NEW - PREMIERE "Scanning the Pyramids" | Season 17 - Episode 1 | First aired: January 24, 2018
 
