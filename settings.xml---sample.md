@@ -1,0 +1,39 @@
+<settings>
+    <setting id="zipcode" value="92101" />
+    <setting id="lineup" value="Local Over the Air Broadcast" />
+    <setting id="lineupcode" value="lineupId" />
+    <setting id="device" value="-" />
+    <setting id="days" value="1" />
+    <setting id="xdetails" value="true" />
+    <setting id="xdesc" value="true" />
+    <setting id="slist" value="20377,40462,29024,30697,49377,101904,21213,45740,24028,69874,50770" />
+    <setting id="epgenre" value="2" />
+    <setting id="epicon" value="1" />
+    <setting id="tvhoff" value="false" />
+    <setting id="tvhurl" value="127.0.0.1" />
+    <setting id="tvhport" value="9981" />
+    <setting id="usern" value="" />
+    <setting id="passw" value="" />
+    <setting id="tvhmatch" value="true" />
+    <setting id="chmatch" value="true" />
+    <setting id="desc01" value="10" />
+    <setting id="desc02" value="18" />
+    <setting id="desc03" value="6" />
+    <setting id="desc04" value="13" />
+    <setting id="desc05" value="6" />
+    <setting id="desc06" value="15" />
+    <setting id="desc07" value="2" />
+    <setting id="desc08" value="9" />
+    <setting id="desc09" value="2" />
+    <setting id="desc10" value="14" />
+    <setting id="desc11" value="6" />
+    <setting id="desc12" value="11" />
+    <setting id="desc13" value="6" />
+    <setting id="desc14" value="12" />
+    <setting id="desc15" value="6" />
+    <setting id="desc16" value="20" />
+    <setting id="desc17" value="6" />
+    <setting id="desc18" value="19" />
+    <setting id="desc19" value="0" />
+    <setting id="desc20" value="0" />
+</settings>
