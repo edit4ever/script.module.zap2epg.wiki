@@ -18,3 +18,8 @@ The top of the xmltv.xml file will contain station lists that look like the foll
 		<display-name>8.1</display-name>
 		<icon src="http://zap2it.tmsimg.com/h3/NowShowing/21212/s28711_h3_aa.png" />
 	</channel>
+
+For each station you would like to include in the guide data download, copy the number from the channel id `<channel id="21212.zap2epg">` in this example 21212 and add it to the list of numbers in the `slist` setting. Separate each number with a comma.
+
+To include all stations, leave this setting blank like this:
+`<setting id="slist">21212,73496,100093,20377,24028,69874,50770,106580</setting>`
