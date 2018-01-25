@@ -9,4 +9,12 @@ If you would like to limit the download data by only downloading the information
 1. Run the zap2peg.py script
 1. After the xmltv.xml is generated - open it
 
+The top of the xmltv.xml file will contain station lists that look like the following:
 
+`	<channel id="21212.zap2epg">`
+		`<display-name>KFMB-DT</display-name>`
+		`<display-name>8.1 KFMBDT</display-name>`
+		`<display-name>KFMBDT</display-name>`
+		`<display-name>8.1</display-name>`
+		`<icon src="http://zap2it.tmsimg.com/h3/NowShowing/21212/s28711_h3_aa.png" />`
+	`</channel>`
