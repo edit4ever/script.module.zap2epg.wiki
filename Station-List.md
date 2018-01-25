@@ -1,0 +1,12 @@
+## Editing the station list setting
+`<setting id="slist">21212,73496,100093,20377,24028,69874,50770,106580</setting>`
+
+If you would like to limit the download data by only downloading the information for specific stations, you will need to get the list of station ids.  In order to do this outside of the kodi addon, follow the steps below.
+
+1. Configure the settings.xml file for your lineup and tvheadend options
+1. Set the number of days to 1 `<setting id="days">1</setting>`
+1. Disable the download extra details option `<setting id="xdetails">false</setting>`
+1. Run the zap2peg.py script
+1. After the xmltv.xml is generated - open it
+
+
