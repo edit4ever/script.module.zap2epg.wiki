@@ -6,7 +6,7 @@
     <setting id="days" value="1" />
     <setting id="xdetails" value="true" />
     <setting id="xdesc" value="true" />
-    <setting id="slist" value="20377,40462,29024,30697,49377,101904,21213,45740,24028,69874,50770" />
+    <setting id="slist" value="20377,40462,29024,30697,49377,101904,69874,50770" />
     <setting id="epgenre" value="2" />
     <setting id="epicon" value="1" />
     <setting id="tvhoff" value="false" />
